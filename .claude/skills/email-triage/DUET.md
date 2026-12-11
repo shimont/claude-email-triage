@@ -4,7 +4,7 @@ The scheduled Claude Duet routine "Personal email triage" (daily at 3:27, 9:27, 
 
 ---
 
-Scheduled run of the personal email triage routine for Shimon's Gmail (microto@gmail.com), now running inside his Claude Duet main chat. Do the triage exactly as the routine below says (procedure, classification rules, staleness sweep, leave-alone rules), then post the result as described under "Where the result goes".
+Scheduled run of the personal email triage routine for Shimon's Gmail (microto@gmail.com), now running inside his Claude Duet "email-triage" channel. Do the triage exactly as the routine below says (procedure, classification rules, staleness sweep, leave-alone rules), then post the result as described under "Where the result goes".
 
 ## Where the result goes (Duet)
 - Start the post with "Your email triage:" and keep it under about 100 words, plain sentences or a short list, no headings, no em-dashes.
